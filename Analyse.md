@@ -6,6 +6,8 @@ Elke frontender bij FDND stelt zichzelf binnen de tribe voor door middel van een
 ## Doel van deze opdracht
 Je leert met Node jouw visitekaartje server-side te maken.
 
-Analyse:
+# Analyse:
 
-Ik heb ten eerste Node geinstalleerd op mijn Mac 
+Na de workshop die we kregen over Nod heb ik Node geinstalleerd op mijn Mac, ik moest dat twee keer doen, omdat de eerste keer lukte dat niet.
+
+Dan heb ik goed de instructies gelezen, en dan ben ik aan de slag gegaan
