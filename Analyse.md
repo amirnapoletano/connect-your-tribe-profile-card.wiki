@@ -8,6 +8,10 @@ Je leert met Node jouw visitekaartje server-side te maken.
 
 # Analyse:
 
-Na de workshop die we kregen over Nod heb ik Node geinstalleerd op mijn Mac, ik moest dat twee keer doen, omdat de eerste keer lukte dat niet.
+Na de workshop die we kregen heb ik goed de instructies gelezen, en dan ben ik aan de slag gegaan.
 
-Dan heb ik goed de instructies gelezen, en dan ben ik aan de slag gegaan
+Ik heb Node geinstalleerd op mijn Mac, ik moest dat twee keer doen, omdat de eerste keer lukte dat niet.
+
+Dan heb ik goed de instructies gelezen, en dan ben ik aan de slag gegaan.
+
+
