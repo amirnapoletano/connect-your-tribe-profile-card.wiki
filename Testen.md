@@ -1,1 +1,1 @@
-Mijn visite kaartje werkt prima!
+Ik heb mijn visitekaartje door mijn klasgenoten laten testen tijdens een code&design review, ze hebben issues ingeschoten en die ben ik aan het verweken, ik heb er al een paar verwerkt
