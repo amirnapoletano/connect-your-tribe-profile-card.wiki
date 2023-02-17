@@ -11,11 +11,5 @@ Je leert met Node jouw visitekaartje server-side te maken.
 
 Na de workshop die we kregen op maandag heb ik goed de instructies gelezen van het eerste deel van de leertaak, en dan ben ik aan de slag gegaan.
 
-##Ontwikkelomgeving
 
-Ik heb Node geinstalleerd op mijn Mac, ik moest dat twee keer doen, omdat de eerste keer lukte dat niet, ben dan ddor de installatie proces heen gegaan, ik heb in de terminal npm install gescheven en kreeg ik alle packeges automatisch geinstalleerd
-
-##Analyse tweede deel van de leertaak:
-
-Ik heb vervolgens mijn gegevens in de JSON
 
