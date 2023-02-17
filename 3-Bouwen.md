@@ -1,7 +1,12 @@
 # Het bouw fase
 Ik heb de repository gecloned en via GitHub Desktop in VScode geopend 
+#Ontwikkelomgeving
 
-Om nodeJS te installeren heb ik in een nieuwe terminal van VScode de command npm install geschreven.
+Ik heb Node geinstalleerd op mijn Mac.
+
+Om nodeJS te installeren heb ik in een nieuwe terminal van VScode de command npm install geschreven en ik kreeg een allerlei packeges automatisch geinstalleerd.
+
+
 
 Ik heb het HTML code van mijn visite kaartje uit sprint 1 gekopieerd en in de index.ejs bestand geplakt:
 https://github.com/amirdev98/connect-your-tribe-profile-card/blob/main/views/index.ejs
