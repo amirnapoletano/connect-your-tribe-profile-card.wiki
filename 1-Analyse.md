@@ -6,10 +6,14 @@ Elke frontender bij FDND stelt zichzelf binnen de tribe voor door middel van een
 
 ## Doel van deze opdracht
 Je leert met Node jouw visitekaartje server-side te maken.
-
-## Analyse eerste deel van de leertaak:
+df,w
+## Analyse 1º deel van de leertaak:
 
 Na de workshop die we kregen op maandag heb ik goed de instructies gelezen van het eerste deel van de leertaak, en dan ben ik aan de slag gegaan.
 
+
+## Analyse 2º deel van de leertaak:
+
+Ik heb de rest van de uitleg goed door gelezen, ik wou nog een planning gaan maken maar ik weet niet echt hoe projects van GitHub werkt.
 
 
