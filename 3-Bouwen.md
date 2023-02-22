@@ -26,15 +26,18 @@ Met de command npm start was de visite kaartje was te zien bij het adress http:/
 Ik heb toen nog data uit de API geëxtrapoleerd, hoe heb ik dat gedaan?
 
 
-Ik heb de voorbeeld van prof Justus genomen, en die heb ik in mijn index.js geplakt, dan heb ik de slug veranderd naar mijn naam en uiteindelijk heb ik het woord "data" toegevoegd.
+Ik heb de voorbeeld van prof Justus genomen, en die heb ik in mijn index.js geplakt, dan heb ik de slug veranderd naar mijn naam en uiteindelijk heb ik het woord "data" toegevoegd:
 
-De code is in diet link te bekijken:
+https://github.com/amirdev98/connect-your-tribe-profile-card/blob/main/index.js#L4
+
+
 https://github.com/amirdev98/connect-your-tribe-profile-card/blob/main/index.js#L21
 
 
 
 
 Dan heb ik de data uit de API in mijn index.ejs toegevoegd:
+https://github.com/amirdev98/connect-your-tribe-profile-card/blob/main/views/index.ejs#L6
 
 
 
