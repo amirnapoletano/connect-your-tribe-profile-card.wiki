@@ -36,8 +36,10 @@ https://github.com/amirdev98/connect-your-tribe-profile-card/blob/main/index.js#
 
 
 
-Dan heb ik de data uit de API in mijn index.ejs toegevoegd:
+Dan heb ik de data uit de API in mijn index.ejs toegevoegd, bijvoorbeeld mijn naam en mijn avatar:
+
 https://github.com/amirdev98/connect-your-tribe-profile-card/blob/main/views/index.ejs#L6
 
+https://github.com/amirdev98/connect-your-tribe-profile-card/blob/main/views/index.ejs#L21
 
 
